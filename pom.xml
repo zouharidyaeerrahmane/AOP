@@ -11,6 +11,7 @@
 
     <modules>
         <module>aspectj</module>
+        <module>spring-aop</module>
     </modules>
 
     <properties>
