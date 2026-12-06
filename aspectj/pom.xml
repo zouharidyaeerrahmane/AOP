@@ -12,10 +12,6 @@
 
     <artifactId>aspectj-demo</artifactId>
 
-    <properties>
-        <aspectj.version>1.9.22.1</aspectj.version>
-    </properties>
-
     <dependencies>
         <dependency>
             <groupId>org.aspectj</groupId>

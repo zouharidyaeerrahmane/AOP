@@ -4,6 +4,7 @@ import ma.enset.service.IMetier;
 import org.springframework.context.annotation.AnnotationConfigApplicationContext;
 import org.springframework.context.annotation.ComponentScan;
 import org.springframework.context.annotation.Configuration;
+import org.springframework.context.annotation.EnableAspectJAutoProxy;
 
 public class Main {
     public static void main(String[] args) {
@@ -21,5 +22,6 @@ public class Main {
 
 @Configuration
 @ComponentScan("ma.enset")
+@EnableAspectJAutoProxy
 class MyConfig {
 }
